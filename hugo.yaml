@@ -8,6 +8,7 @@ module:
       mounts:
         - source: docs
           target: content
+    - path: github.com/imfing/hextra
 
 menu:
   main:
