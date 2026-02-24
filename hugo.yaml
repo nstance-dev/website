@@ -2,10 +2,6 @@ baseURL: https://nstance.dev/
 languageCode: en-us
 title: Nstance
 
-params:
-  footer:
-    displayPoweredBy: false
-
 module:
   imports:
     - path: github.com/nstance-dev/nstance
@@ -14,15 +10,44 @@ module:
           target: content/docs
     - path: github.com/imfing/hextra
 
+params:
+  description: Nstance is a next-gen VM auto-scaler for AWS, Google Cloud, and Proxmox with (optional) Kubernetes support
+  externalLinkDecoration: true
+  search:
+    enable: true
+    type: flexsearch
+  analytics:
+    umami:
+      serverURL: "https://cloud.umami.is"
+      websiteID: "192d21b2-053d-4597-91e4-ae683491b318"
+      scriptName: "script.js"
+  navbar:
+    displayLogo: true
+  customCSS:
+    - css/custom.css
+  footer:
+    displayPoweredBy: false
+
 menu:
   main:
-    - name: GitHub
-      url: https://github.com/nstance-dev/nstance
-      weight: 100
+    - name: Search
+      weight: 1
       params:
-        external: true
+        type: search
     - name: Discord
       url: https://go.nadrama.com/discord
-      weight: 110
+      weight: 5
       params:
         external: true
+    - name: GitHub
+      url: https://github.com/nstance-dev/nstance
+      weight: 10
+      params:
+        external: true
+  sidebar:
+    - name: GitHub
+      url: https://github.com/nstance-dev/nstance
+      weight: 1
+
+outputs:
+  home: [html, llms]
