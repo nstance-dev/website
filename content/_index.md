@@ -1,21 +1,50 @@
 ---
-title: "Nstance"
+title: "Nstance Next-Gen VM Auto-Scaler"
 description: "Nstance is a next-gen VM auto-scaler for AWS, Google Cloud, and Proxmox with (optional) Kubernetes support"
+layout: hextra-home
 ---
 
-# Nstance
+{{< hextra/hero-badge >}}
+  Open Source, Apache 2.0 licensed
+{{< /hextra/hero-badge >}}
 
-Nstance is a next-gen VM auto-scaler for AWS, Google Cloud, and Proxmox with (optional) Kubernetes support.
+{{< hextra/hero-headline style="margin-top: 1.5rem; margin-bottom: 0.5rem;" >}}
+  Next-gen VM auto-scaler
+{{< /hextra/hero-headline >}}
 
-Nstance is a faster alternative to traditional Auto-Scaling Groups (ASGs), and replaces the "glue" scripts with a VM provisioner integrated with certificate issuance, secrets management, health monitoring, scaling, and instance rotation/expiry, and more.
+{{< hextra/hero-subtitle style="font-size: 2rem; color: #4b5563; margin-bottom: 0.75rem;" >}}
+  for AWS, Google Cloud, and Proxmox
+{{< /hextra/hero-subtitle >}}
 
-Key features:
+{{< hextra/hero-subtitle style="margin-bottom: 2.5rem; max-width: 50rem;" >}}
+  A faster alternative to traditional Auto-Scaling Groups (ASGs), replacing glue scripts and complexity with a VM provisioner integrated with certificate issuance, secrets management, health monitoring, instance expiry, and more.
+{{< /hextra/hero-subtitle >}}
 
-- **Fast instance scaling** — provision Kubernetes nodes without the delay of traditional bootstrap and certificate workflows.
-- **Cloud-agnostic** — supports public cloud (AWS, Google Cloud) and on-prem/private cloud (Proxmox VE).
-- **Not just for Kubernetes** — agnostic design for any workload: Docker Compose VMs, NAT gateways, and more.
-- **Built-in CA** — integrated certificate authority for fast and secure certificate issuance and renewal/rotation.
-- **Self-healing** — automatic detection and replacement of unhealthy instances.
-- **Spot instance support** — automatic draining and termination handling.
+{{< hextra/hero-button text="Get Started" link="/docs/getting-started" style="margin-bottom: 2rem;" >}}
 
-[Get Started →](/quickstart/)
+{{< hextra/feature-grid >}}
+  {{< hextra/feature-card
+    title="Faster Instance Scaling"
+    subtitle="Provision Kubernetes nodes without the delay of traditional bootstrap and certificate workflows."
+  >}}
+  {{< hextra/feature-card
+    title="Cloud-Agnostic"
+    subtitle="Supports public cloud (AWS, Google Cloud) and on-prem/private cloud (Proxmox VE)."
+  >}}
+  {{< hextra/feature-card
+    title="Not Just for Kubernetes"
+    subtitle="Agnostic design for any workload: Docker Compose VMs, NAT gateways, and more."
+  >}}
+  {{< hextra/feature-card
+    title="Built-in CA"
+    subtitle="Integrated certificate authority for fast and secure certificate issuance and renewal/rotation."
+  >}}
+  {{< hextra/feature-card
+    title="Self-Healing"
+    subtitle="Automatic detection and replacement of unhealthy instances."
+  >}}
+  {{< hextra/feature-card
+    title="Spot Instance Support"
+    subtitle="Automatic draining and termination handling."
+  >}}
+{{< /hextra/feature-grid >}}
