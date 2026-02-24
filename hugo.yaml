@@ -7,7 +7,7 @@ module:
     - path: github.com/nstance-dev/nstance
       mounts:
         - source: docs
-          target: content
+          target: content/docs
     - path: github.com/imfing/hextra
 
 menu:
