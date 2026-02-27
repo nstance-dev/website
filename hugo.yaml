@@ -1,6 +1,7 @@
 baseURL: https://nstance.dev/
 languageCode: en-us
 title: Nstance
+enableRobotsTXT: true
 
 module:
   imports:
@@ -56,4 +57,6 @@ menu:
       weight: 1
 
 outputs:
-  home: [html, llms]
+  home: [html, llms, markdown]
+  page: [html, markdown]
+  section: [html, markdown]
