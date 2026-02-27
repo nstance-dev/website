@@ -25,26 +25,38 @@ layout: hextra-home
 {{< hextra/feature-grid >}}
   {{< hextra/feature-card
     title="Faster Instance Scaling"
-    subtitle="Provision Kubernetes nodes without the delay of traditional bootstrap and certificate workflows."
-  >}}
-  {{< hextra/feature-card
-    title="Cloud-Agnostic"
-    subtitle="Supports public cloud (AWS, Google Cloud) and on-prem/private cloud (Proxmox VE)."
+    subtitle="Provision Kubernetes nodes faster than traditional bootstrap and certificate workflow methods."
   >}}
   {{< hextra/feature-card
     title="Not Just for Kubernetes"
-    subtitle="Agnostic design for any workload: Docker Compose VMs, NAT gateways, and more."
+    subtitle="Agnostic design for any workload e.g. Docker Compose VMs, NAT gateways, and more."
+  >}}
+  {{< hextra/feature-card
+    title="Multi-Cloud & Hybrid-Cloud"
+    subtitle="Supports public cloud (AWS, Google Cloud) and on-prem/private cloud (Proxmox VE)."
+  >}}
+  {{< hextra/feature-card
+    title="Self Healing & Instance Expiry"
+    subtitle="Automatic detection and replacement of unhealthy instances. Automatic rotation with configurable expiry."
   >}}
   {{< hextra/feature-card
     title="Built-in CA"
     subtitle="Integrated certificate authority for fast and secure certificate issuance and renewal/rotation."
   >}}
   {{< hextra/feature-card
-    title="Self-Healing"
-    subtitle="Automatic detection and replacement of unhealthy instances."
+    title="Spot Instance Support"
+    subtitle="With Kubernetes node draining and termination handling."
   >}}
   {{< hextra/feature-card
-    title="Spot Instance Support"
-    subtitle="Automatic draining and termination handling."
+    title="Kubernetes Auto-Scaling"
+    subtitle="Nstance includes its own Operator and CRDs which enables integration with the Cluster Autoscaler via Cluster API."
+  >}}
+  {{< hextra/feature-card
+    title="On-Demand Instances"
+    subtitle="Using Kubernetes Pod annotations, the Nstance Operator will create a new dedicated VM for the lifetime of the Pod."
+  >}}
+  {{< hextra/feature-card
+    title="Multi-Tenancy"
+    subtitle="Run one or more Kubernetes clusters with isolation on each Nstance cluster."
   >}}
 {{< /hextra/feature-grid >}}
