@@ -17,7 +17,7 @@ layout: hextra-home
 {{< /hextra/hero-subtitle >}}
 
 {{< hextra/hero-subtitle style="margin-bottom: 2.5rem; max-width: 50rem;" >}}
-  A faster alternative to traditional Auto-Scaling Groups (ASGs), replacing glue scripts and complexity with a VM provisioner integrated with certificate issuance, secrets management, health monitoring, instance expiry, and more.
+  A faster alternative to traditional Auto-Scaling Groups (ASGs), replacing glue scripts and complexity with a cloud-agnostic VM provisioner.
 {{< /hextra/hero-subtitle >}}
 
 {{< hextra/hero-button text="Get Started" link="/docs/getting-started" style="margin-bottom: 2rem;" >}}
