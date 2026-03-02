@@ -1,2 +1,4 @@
 github.com/imfing/hextra v0.12.0 h1:f6y35hW/WDJEcx9S0dOmbICOBxYE0PmP6IJFsTUgVyY=
 github.com/imfing/hextra v0.12.0/go.mod h1:YAv8XRNSmcqjieFwI7fVQK1AoY2Do+45DO9HGqxSGu4=
+github.com/nstance-dev/nstance v0.0.0-20260302121232-bcb3b2b3f3d3 h1:hUA3Z5F7CG0wp02/QgXGu2d/gVma0wo/P2UvVZ9thuU=
+github.com/nstance-dev/nstance v0.0.0-20260302121232-bcb3b2b3f3d3/go.mod h1:eOOHmVMoGRlXd57be2c7BQMa+fX1LM3kIvYSoIaP5ts=
